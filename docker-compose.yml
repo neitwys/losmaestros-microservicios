@@ -186,5 +186,8 @@ services:
     ports:
       - "5173:80"
 
+    volumes:
+      - "${WEB_PATH:-../web-los-maestros}/public/img:/usr/share/nginx/html/img:ro"
+
 volumes:
   db:
